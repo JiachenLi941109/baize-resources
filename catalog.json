@@ -113,7 +113,7 @@
     {
       "kind": "kit",
       "id": "home-ledger",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "name": "个人账本",
       "description": "用一张支出明细表完成记账、分类和月底核对。",
       "purpose": "life",
@@ -121,7 +121,7 @@
         "记账",
         "月度回顾"
       ],
-      "sha256": "71f6ce7262ee16f786530f06d25677cb8c68682e4517d36a762b9f84b7bc3014"
+      "sha256": "c491c36ca5ce318638ca9f323152b85cec80e61dd5422c01094bf6c150a58707"
     },
     {
       "kind": "kit",
@@ -208,7 +208,7 @@
     {
       "kind": "agent",
       "id": "ledger-clerk",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "日常记账助手",
       "description": "把口述支出整理成待确认的账单，并协助月底核对。",
       "purpose": "life",
@@ -218,7 +218,7 @@
       ],
       "icon": "📒",
       "iconColor": "teal",
-      "sha256": "ed00e5c21bd8e2f50ee6c0a536c380e362163ce2cba85d0472262c9283b4b64f"
+      "sha256": "abc222deb109237c840f25f088b5ec761aba9d6d2ee0a6a87622b8d869b8bb0b"
     },
     {
       "kind": "agent",
@@ -298,7 +298,7 @@
     {
       "kind": "skill",
       "id": "expense-split",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "账单拆分",
       "description": "把一句消费描述拆成可逐行录入的支出明细。",
       "purpose": "life",
@@ -308,7 +308,7 @@
       ],
       "icon": "🧾",
       "iconColor": "teal",
-      "sha256": "5863f90883e79b2b404847436f9af909fdd58125b3f2040f0ce288920d335cef"
+      "sha256": "a7c6a8f967aa6c5026dccba985a7f9b15530d957fbc2f042f8c7db494fa102cd"
     },
     {
       "kind": "skill",

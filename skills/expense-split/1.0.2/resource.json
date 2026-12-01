@@ -1,0 +1,31 @@
+{
+  "kind": "skill",
+  "id": "expense-split",
+  "version": "1.0.2",
+  "name": "账单拆分",
+  "description": "把一句消费描述拆成可逐行录入的支出明细。",
+  "purpose": "life",
+  "tags": [
+    "记账",
+    "月度回顾"
+  ],
+  "icon": "🧾",
+  "iconColor": "teal",
+  "skill": {
+    "instructions": "## 如何拆分\n\n1. 从消费描述中提取事项、金额、币种和日期。\n2. 对有明确小计的项目分别列行。只有总额时保留一行，标记待拆分。\n3. 单列退款、折扣和代垫。遇到难以归类的项目，先保留原话并请用户确认。\n\n混合小票和代付的处理示例见[拆分规则](references/splitting-rules.md)。\n\n## 录入前核对\n\n逐行汇总金额，与实际付款比较。遇到相对日期或合计有差额时，标明待确认项。完整步骤见[核对清单](references/reconciliation.md)。",
+    "example": {
+      "input": "周日超市共 68 元，水果 30 元，洗衣液 38 元。",
+      "output": "两行：水果 30 元，食品；洗衣液 38 元，家居。合计 68 元。日期保留为周日，录入前确认具体日期。"
+    },
+    "references": [
+      {
+        "path": "references/splitting-rules.md",
+        "sha256": "376b35205b742a1ebd14b96ff5dbdfa9b03e255d4e951619f5b606f7f67c31da"
+      },
+      {
+        "path": "references/reconciliation.md",
+        "sha256": "ec553ec6738f0580eb34b79e08ce58efdb33b5279e8cdde6b295dd24f434a199"
+      }
+    ]
+  }
+}

@@ -17,3 +17,5 @@
 代理和技能的发布者可以在 `resource.json` 中指定图标。例如 `"icon": "🧾", "iconColor": "teal"` 会显示青绿色圆底的小票。自带图片请将文件放在同一版本的 `assets/` 目录，填写 `"icon": "asset:assets/icon.png"`。支持 PNG、JPEG 和 WebP。透明图案可搭配底色，自带背景的图片可省略 `iconColor`。
 
 原型通过公开的 `catalog-ref.txt` 获取已验证目录的 Git 提交号，可直接匿名读取静态文件。发布时先提交内容与生成的目录，运行 `git rev-parse HEAD > catalog-ref.txt`，再单独提交这个指针并推送。这样一次访问的目录和正文均来自同一个提交。
+
+技能可以在版本目录的 `references/` 下附带 Markdown 或纯文本。例如「账单拆分」在 `skill.references` 中列出每个文件的 `path` 和文件原始字节的 `sha256`。在技能正文中使用相对链接即可打开该文件。只有正文的技能可以省略此字段。

@@ -50,6 +50,17 @@ for (const kind of kinds) {
       }
       const data = resource[kind]
       await validateIcon(resource, path.join(folder, id, version))
+      if (kind === 'skill' && data.references !== undefined) {
+        const seen = new Set()
+        for (const ref of data.references) {
+          if (!/^references\/(?:[\p{L}\p{N}_-]+\/)*[\p{L}\p{N}_-][\p{L}\p{N}_.-]*\.(md|txt)$/u.test(ref.path) || seen.has(ref.path)) {
+            throw Error('Invalid skill reference path: ' + ref.path)
+          }
+          seen.add(ref.path)
+          const bytes = await readFile(path.join(folder, id, version, ref.path))
+          if (createHash('sha256').update(bytes).digest('hex') !== ref.sha256) throw Error('Reference checksum mismatch: ' + ref.path)
+        }
+      }
       const entry = {kind, id, version, name, description, purpose, tags, icon: resource.icon, iconColor: resource.iconColor,
         sha256: createHash('sha256').update(bytes).digest('hex')}
       if (kind === 'template') {
