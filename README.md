@@ -11,3 +11,5 @@
 资源文件位于各自的 `kits/`、`templates/`、`agents/`、`skills/` 目录下，路径为 `<目录>/<id>/<version>/resource.json`。每份套件引用一份模板、一位代理和一项技能。引用指明类型、ID 和精确版本。套件声明默认成员；代理和技能各附使用说明及一组输入输出示例。
 
 编辑时新增版本目录，保留已发布版本的原文件。运行 `node scripts/catalog.mjs` 生成目录，再运行 `node scripts/catalog.mjs --check`。原型在同一 Git 提交下读取目录与版本文件，并核对 SHA-256。浏览器中的下载记录供原型演示使用。
+
+原型通过公开的 `catalog-ref.txt` 获取已验证目录的 Git 提交号，可直接匿名读取静态文件。发布时先提交内容与生成的目录，运行 `git rev-parse HEAD > catalog-ref.txt`，再单独提交这个指针并推送。这样一次访问的目录和正文均来自同一个提交。
