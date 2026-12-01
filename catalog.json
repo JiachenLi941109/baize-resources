@@ -11,6 +11,9 @@
         "复习",
         "阅读"
       ],
+      "contains": [
+        "page"
+      ],
       "sha256": "dfca5469de143beffc5c229efaaede12c05e6da634965b00de93d2869ac1149a"
     },
     {
@@ -24,6 +27,9 @@
         "会议",
         "决策"
       ],
+      "contains": [
+        "page"
+      ],
       "sha256": "d82905eabfdfe608948eb01cd84f53d9e006330bfcbe1276f88035f909072f15"
     },
     {
@@ -36,6 +42,9 @@
       "tags": [
         "旅行",
         "清单"
+      ],
+      "contains": [
+        "page"
       ],
       "sha256": "932e4ab261d67decaa5983fdd3998b102c600e2ce255d130ab7ae96600c56edb"
     }

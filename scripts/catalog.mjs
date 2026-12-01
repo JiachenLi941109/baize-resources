@@ -4,6 +4,13 @@ import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
+function contentTypes(nodes) {
+  return nodes.flatMap(node => {
+    if (node.type === 'folder') return contentTypes(node.children ?? [])
+    if (!['page', 'database', 'tasklist'].includes(node.type)) throw Error('Invalid node type: ' + node.type)
+    return [node.type]
+  })
+}
 const resources = []
 for (const id of (await readdir(path.join(root, 'templates'))).sort()) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw Error('Invalid template id: ' + id)
@@ -18,7 +25,8 @@ for (const id of (await readdir(path.join(root, 'templates'))).sort()) {
   if (kind !== 'template' || identity.id !== id || identity.version !== version ||
       !name || !description || !['work','life','study'].includes(purpose) ||
       !Array.isArray(tags) || !template?.nodes?.length) throw Error('Invalid package: ' + id)
-  resources.push({ kind, id, version, name, description, purpose, tags, sha256: createHash('sha256').update(bytes).digest('hex') })
+  const contains = [...new Set(contentTypes(template.nodes))].sort()
+  resources.push({ kind, id, version, name, description, purpose, tags, contains, sha256: createHash('sha256').update(bytes).digest('hex') })
 }
 const catalog = JSON.stringify({ resources }, null, 2) + '\n'
 const filename = path.join(root, 'catalog.json')
