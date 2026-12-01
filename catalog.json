@@ -1,0 +1,43 @@
+{
+  "resources": [
+    {
+      "kind": "template",
+      "id": "active-recall",
+      "version": "1.0.0",
+      "name": "主动回忆练习",
+      "description": "先闭卷作答，再对照资料订正，把错误变成下一次复习的问题。",
+      "purpose": "study",
+      "tags": [
+        "复习",
+        "阅读"
+      ],
+      "sha256": "dfca5469de143beffc5c229efaaede12c05e6da634965b00de93d2869ac1149a"
+    },
+    {
+      "kind": "template",
+      "id": "decision-meeting",
+      "version": "1.0.0",
+      "name": "决策会议记录",
+      "description": "把备选项、会议决议和会后行动写进同一页。",
+      "purpose": "work",
+      "tags": [
+        "会议",
+        "决策"
+      ],
+      "sha256": "d82905eabfdfe608948eb01cd84f53d9e006330bfcbe1276f88035f909072f15"
+    },
+    {
+      "kind": "template",
+      "id": "weekend-trip",
+      "version": "1.0.0",
+      "name": "周末出行手册",
+      "description": "把路线、预订确认和离家前的清单整理在一起。",
+      "purpose": "life",
+      "tags": [
+        "旅行",
+        "清单"
+      ],
+      "sha256": "932e4ab261d67decaa5983fdd3998b102c600e2ce255d130ab7ae96600c56edb"
+    }
+  ]
+}

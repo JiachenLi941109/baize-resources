@@ -1,0 +1,22 @@
+{
+  "kind": "template",
+  "id": "decision-meeting",
+  "version": "1.0.0",
+  "name": "决策会议记录",
+  "description": "把备选项、会议决议和会后行动写进同一页。",
+  "purpose": "work",
+  "tags": [
+    "会议",
+    "决策"
+  ],
+  "template": {
+    "category": "page",
+    "nodes": [
+      {
+        "type": "page",
+        "name": "决策会议",
+        "content": "## 需要决定什么\n\n把议题写成一个今天可以回答的问题。\n\n## 备选项\n\n| 选项 | 收益 | 代价或风险 |\n| --- | --- | --- |\n| A | | |\n| B | | |\n\n## 决议与依据\n\n选择：\n\n依据：\n\n## 会后行动\n\n| 行动 | 负责人 | 截止日期 | 验收方式 |\n| --- | --- | --- | --- |\n| | | | |\n\n## 待确认\n\n- [ ] \n"
+      }
+    ]
+  }
+}

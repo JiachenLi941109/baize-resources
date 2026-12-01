@@ -1,0 +1,33 @@
+{
+  "kind": "template",
+  "id": "weekend-trip",
+  "version": "1.0.0",
+  "name": "周末出行手册",
+  "description": "把路线、预订确认和离家前的清单整理在一起。",
+  "purpose": "life",
+  "tags": [
+    "旅行",
+    "清单"
+  ],
+  "template": {
+    "category": "workflow",
+    "nodes": [
+      {
+        "type": "folder",
+        "name": "周末出行手册",
+        "children": [
+          {
+            "type": "page",
+            "name": "行程与备选",
+            "content": "## 出行窗口\n\n出发时间：\n\n最晚返程：\n\n## 路线\n\n| 日期 | 地点或活动 | 交通与时长 |\n| --- | --- | --- |\n| | | |\n\n## 雨天备选\n\n写下一个室内去处，以及决定换路线的时间。\n"
+          },
+          {
+            "type": "page",
+            "name": "预订与行李",
+            "content": "## 待确认的预订\n\n- [ ] 核对去程与返程时间\n- [ ] 记录住宿的入住方式和取消期限\n\n## 离家前\n\n- [ ] 证件与车票\n- [ ] 充电器与必需药品\n\n## 返程后\n\n最值得保留的一站：\n"
+          }
+        ]
+      }
+    ]
+  }
+}
