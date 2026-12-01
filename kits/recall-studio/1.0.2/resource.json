@@ -1,0 +1,37 @@
+{
+  "kind": "kit",
+  "id": "recall-studio",
+  "version": "1.0.2",
+  "name": "主动回忆",
+  "description": "从一段教材开始，完成出题、作答、订正和下次复习。",
+  "purpose": "study",
+  "tags": [
+    "复习",
+    "自测"
+  ],
+  "kit": {
+    "guide": "把教材片段交给教练，用自测题生成提出不同难度的问题。在练习模板先写原答案，再对照材料记录遗漏，把最薄弱的一题留给明天。",
+    "members": [
+      {
+        "kind": "template",
+        "id": "active-recall",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "agent",
+        "id": "recall-coach",
+        "version": "1.0.1"
+      },
+      {
+        "kind": "skill",
+        "id": "recall-prompts",
+        "version": "1.0.1"
+      }
+    ],
+    "entry": {
+      "kind": "agent",
+      "id": "recall-coach",
+      "version": "1.0.1"
+    }
+  }
+}

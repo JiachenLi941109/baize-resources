@@ -100,80 +100,80 @@
     {
       "kind": "kit",
       "id": "decision-room",
-      "version": "1.0.1",
-      "name": "会议决策套件",
+      "version": "1.0.2",
+      "name": "会议决策",
       "description": "从一个待决问题走到可跟进的会议结论。",
       "purpose": "work",
       "tags": [
         "会议",
         "决策"
       ],
-      "sha256": "27f464d2076d7fadd5839f1cc4340808c95c3de156ef7de42dfe9537485c371d"
+      "sha256": "fbe1bdaa875a7d7f67da03e076e186a371337042b85958674c52df93c49b9b25"
     },
     {
       "kind": "kit",
       "id": "home-ledger",
-      "version": "1.0.1",
-      "name": "个人账本套件",
+      "version": "1.0.2",
+      "name": "个人账本",
       "description": "用一张支出明细表完成记账、分类和月底核对。",
       "purpose": "life",
       "tags": [
         "记账",
         "月度回顾"
       ],
-      "sha256": "2fa1525d9c65268db927215ada3737588ac5e7edd543eafb45ecebe2c3e7dfb0"
+      "sha256": "71f6ce7262ee16f786530f06d25677cb8c68682e4517d36a762b9f84b7bc3014"
     },
     {
       "kind": "kit",
       "id": "project-relay",
-      "version": "1.0.1",
-      "name": "项目交接套件",
+      "version": "1.0.2",
+      "name": "项目交接",
       "description": "整理接手指南、找出阻塞项，并保留双方确认记录。",
       "purpose": "work",
       "tags": [
         "交接",
         "项目管理"
       ],
-      "sha256": "27eb82fd4f41546a026c9a60ac5d82b5e2814b434a3f33ca49e9d96018cb32a8"
+      "sha256": "06bd31e85c59cb7f4016311b50b8ac12575078f43d9a79f7cb14528363b8914c"
     },
     {
       "kind": "kit",
       "id": "reading-seminar",
-      "version": "1.0.1",
-      "name": "精读研讨套件",
+      "version": "1.0.2",
+      "name": "精读研讨",
       "description": "把一段阅读材料整理成证据卡和一个值得继续追问的问题。",
       "purpose": "study",
       "tags": [
         "阅读",
         "论证"
       ],
-      "sha256": "9ec73c0d0377c0120706a688f65f477adddc695e1bfe8f8c16e51708e5478908"
+      "sha256": "ba2b2dc3c5c3ae973485be8d6f39bc69cb0c9e0254633e1faf9088096ee4df44"
     },
     {
       "kind": "kit",
       "id": "recall-studio",
-      "version": "1.0.1",
-      "name": "主动回忆套件",
+      "version": "1.0.2",
+      "name": "主动回忆",
       "description": "从一段教材开始，完成出题、作答、订正和下次复习。",
       "purpose": "study",
       "tags": [
         "复习",
         "自测"
       ],
-      "sha256": "83c028a15165536c2b1a8da0241228539bd0d9b2fb769b5a530eb48df3e5d0b0"
+      "sha256": "a1140eca10e44547d90a9fab178770ffd5ae7c5d25e5ab3d1ea076604e44e82c"
     },
     {
       "kind": "kit",
       "id": "weekend-getaway",
-      "version": "1.0.1",
-      "name": "周末出行套件",
+      "version": "1.0.2",
+      "name": "周末出行",
       "description": "把两天的路线、预订和雨天备选装进同一本手册。",
       "purpose": "life",
       "tags": [
         "旅行",
         "清单"
       ],
-      "sha256": "186d904c93874e51d661d906decd025072553dd5f3f8da721b4cf8f63a653eca"
+      "sha256": "4c17fef807e70806f45bfbcf2698150d08ec4f5347f4a98ec165ce3e346bff46"
     },
     {
       "kind": "agent",

@@ -56,6 +56,7 @@ for (const kind of kinds) {
         if (!data?.nodes?.length) throw Error('Empty template: ' + id)
         entry.contains = [...new Set(contentTypes(data.nodes))].sort()
       } else if (kind === 'kit') {
+        if (version === versions[0] && name.trimEnd().endsWith('套件')) throw Error('Omit the 套件 suffix from the kit name: ' + id)
         if (!data?.guide || !data.members?.length || !data.members.some(ref => key(ref) === key(data.entry))) throw Error('Invalid kit: ' + id)
       } else if (!data?.instructions || !data.example?.input || !data.example?.output) throw Error('Incomplete guide: ' + id)
       publications.set(key(resource), resource)

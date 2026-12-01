@@ -1,0 +1,37 @@
+{
+  "kind": "kit",
+  "id": "home-ledger",
+  "version": "1.0.2",
+  "name": "个人账本",
+  "description": "用一张支出明细表完成记账、分类和月底核对。",
+  "purpose": "life",
+  "tags": [
+    "记账",
+    "月度回顾"
+  ],
+  "kit": {
+    "guide": "打开支出明细可以直接记一笔。面对混合小票时先用账单拆分，再由记账助手核对合计和日期，确认后把行填进同一本账。",
+    "members": [
+      {
+        "kind": "template",
+        "id": "expense-ledger",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "agent",
+        "id": "ledger-clerk",
+        "version": "1.0.1"
+      },
+      {
+        "kind": "skill",
+        "id": "expense-split",
+        "version": "1.0.1"
+      }
+    ],
+    "entry": {
+      "kind": "template",
+      "id": "expense-ledger",
+      "version": "1.0.0"
+    }
+  }
+}
