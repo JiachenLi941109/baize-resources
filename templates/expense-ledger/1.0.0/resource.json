@@ -1,0 +1,98 @@
+{
+  "kind": "template",
+  "id": "expense-ledger",
+  "version": "1.0.0",
+  "name": "日常支出账本",
+  "description": "一张空账单表，附带录入说明与月末核对清单。",
+  "purpose": "life",
+  "tags": [
+    "记账",
+    "月度回顾"
+  ],
+  "template": {
+    "category": "workflow",
+    "nodes": [
+      {
+        "type": "folder",
+        "name": "日常支出",
+        "children": [
+          {
+            "type": "database",
+            "name": "支出明细",
+            "data": {
+              "meta": {
+                "id": "ledger",
+                "name": "支出明细",
+                "formatVersion": 1,
+                "contentVersion": 1,
+                "createdAt": 1,
+                "updatedAt": 1
+              },
+              "tables": [
+                {
+                  "id": "ledger",
+                  "key": "ledger",
+                  "name": "支出明细",
+                  "schemaVersion": 1,
+                  "orderKey": 0
+                }
+              ],
+              "fields": [
+                {
+                  "id": "item",
+                  "name": "事项",
+                  "type": "text",
+                  "tableId": "ledger",
+                  "orderKey": 0
+                },
+                {
+                  "id": "amount",
+                  "name": "支出金额（元）",
+                  "type": "number",
+                  "tableId": "ledger",
+                  "orderKey": 1
+                },
+                {
+                  "id": "category",
+                  "name": "类别",
+                  "type": "text",
+                  "tableId": "ledger",
+                  "orderKey": 2
+                },
+                {
+                  "id": "date",
+                  "name": "记账日期",
+                  "type": "date",
+                  "tableId": "ledger",
+                  "orderKey": 3
+                },
+                {
+                  "id": "note",
+                  "name": "备注",
+                  "type": "text",
+                  "tableId": "ledger",
+                  "orderKey": 4
+                }
+              ],
+              "views": [
+                {
+                  "id": "all",
+                  "name": "全部支出",
+                  "tableId": "ledger",
+                  "type": "grid",
+                  "orderKey": 0
+                }
+              ],
+              "rows": []
+            }
+          },
+          {
+            "type": "page",
+            "name": "月末核对",
+            "content": "## 记一笔\n\n在支出明细新增一行，填写事项、支出金额、类别和日期。示例：早餐，12 元，餐饮。表内留空，方便从自己的第一笔开始。\n\n## 本月核对\n\n- [ ] 与付款记录逐笔核对\n- [ ] 查明日期、金额相同的疑似重复项\n- [ ] 标出需要补充类别的明细\n\n本月合计：\n希望下个月调整的一项支出："
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "kit",
+  "id": "weekend-getaway",
+  "version": "1.0.0",
+  "name": "周末出行套件",
+  "description": "把两天的路线、预订和雨天备选装进同一本手册。",
+  "purpose": "life",
+  "tags": [
+    "旅行",
+    "清单"
+  ],
+  "kit": {
+    "guide": "先填写出行手册里的返程约束和必去地点，再请出行搭档排路线。把余量检查发现的冲突写回行程页，出发前勾选预订清单。",
+    "members": [
+      {
+        "kind": "template",
+        "id": "weekend-trip",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "agent",
+        "id": "weekend-planner",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "skill",
+        "id": "itinerary-buffer",
+        "version": "1.0.0"
+      }
+    ],
+    "entry": {
+      "kind": "template",
+      "id": "weekend-trip",
+      "version": "1.0.0"
+    }
+  }
+}
