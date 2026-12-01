@@ -100,7 +100,7 @@
     {
       "kind": "kit",
       "id": "decision-room",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "会议决策套件",
       "description": "从一个待决问题走到可跟进的会议结论。",
       "purpose": "work",
@@ -108,12 +108,12 @@
         "会议",
         "决策"
       ],
-      "sha256": "37fb9bed1bbeba5a3e06aef5c20b70e2c24c997d42dcb4154694c2f0c8a1f99a"
+      "sha256": "27f464d2076d7fadd5839f1cc4340808c95c3de156ef7de42dfe9537485c371d"
     },
     {
       "kind": "kit",
       "id": "home-ledger",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "个人账本套件",
       "description": "用一张支出明细表完成记账、分类和月底核对。",
       "purpose": "life",
@@ -121,12 +121,12 @@
         "记账",
         "月度回顾"
       ],
-      "sha256": "6e71360efa0ccc6d5fa27e92becc3fc7a9347ae3abc0735f143ae055046e7b6e"
+      "sha256": "2fa1525d9c65268db927215ada3737588ac5e7edd543eafb45ecebe2c3e7dfb0"
     },
     {
       "kind": "kit",
       "id": "project-relay",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "项目交接套件",
       "description": "整理接手指南、找出阻塞项，并保留双方确认记录。",
       "purpose": "work",
@@ -134,12 +134,12 @@
         "交接",
         "项目管理"
       ],
-      "sha256": "4203fbacec3e96b940badf62c56dc77d697d3a0011f51b5a75352fedf53d0f7a"
+      "sha256": "27eb82fd4f41546a026c9a60ac5d82b5e2814b434a3f33ca49e9d96018cb32a8"
     },
     {
       "kind": "kit",
       "id": "reading-seminar",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "精读研讨套件",
       "description": "把一段阅读材料整理成证据卡和一个值得继续追问的问题。",
       "purpose": "study",
@@ -147,12 +147,12 @@
         "阅读",
         "论证"
       ],
-      "sha256": "0e62fb5e82f808edd921e008320ccdebb97a85589d79b3302b5f4ac212406e8d"
+      "sha256": "9ec73c0d0377c0120706a688f65f477adddc695e1bfe8f8c16e51708e5478908"
     },
     {
       "kind": "kit",
       "id": "recall-studio",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "主动回忆套件",
       "description": "从一段教材开始，完成出题、作答、订正和下次复习。",
       "purpose": "study",
@@ -160,12 +160,12 @@
         "复习",
         "自测"
       ],
-      "sha256": "3c7121ae1adde82a734623ceebc396bb482a547478a2045972ee0db47d417d6a"
+      "sha256": "83c028a15165536c2b1a8da0241228539bd0d9b2fb769b5a530eb48df3e5d0b0"
     },
     {
       "kind": "kit",
       "id": "weekend-getaway",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "周末出行套件",
       "description": "把两天的路线、预订和雨天备选装进同一本手册。",
       "purpose": "life",
@@ -173,12 +173,12 @@
         "旅行",
         "清单"
       ],
-      "sha256": "d7ce72a22c473743590fb8ea5a06eb058c60edbcc6a2fb3f445b0828e2d295bb"
+      "sha256": "186d904c93874e51d661d906decd025072553dd5f3f8da721b4cf8f63a653eca"
     },
     {
       "kind": "agent",
       "id": "critical-reader",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "阅读讨论伙伴",
       "description": "围绕原文追问依据，帮助读者形成自己的判断。",
       "purpose": "study",
@@ -186,12 +186,14 @@
         "阅读",
         "论证"
       ],
-      "sha256": "21b56469734bf37193d90ecf2eb46a144f70f80e36bcc7917da6e4bc5145aac2"
+      "icon": "📖",
+      "iconColor": "purple",
+      "sha256": "f69a215fae92c6fafb1ac0cacac6ded09971a273eafde3d1b79ee2dad80159bf"
     },
     {
       "kind": "agent",
       "id": "handover-partner",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "项目交接搭档",
       "description": "陪交接双方把隐含经验写成可复核的接手步骤。",
       "purpose": "work",
@@ -199,12 +201,14 @@
         "交接",
         "项目管理"
       ],
-      "sha256": "6cab0e70e5aabde5d6cde0375626b7293de791769784f6c2355a999b965a1ffc"
+      "icon": "🗂️",
+      "iconColor": "teal",
+      "sha256": "ab2ea953f596170d201eed9e15803431421e562810ce17ce95f31ae8db8e181a"
     },
     {
       "kind": "agent",
       "id": "ledger-clerk",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "日常记账助手",
       "description": "把口述支出整理成待确认的账单，并协助月底核对。",
       "purpose": "life",
@@ -212,12 +216,14 @@
         "记账",
         "月度回顾"
       ],
-      "sha256": "fe7ee2e1caf6eaf248e1332e8896021dc3a603287e752743cf5089bc67bc6b17"
+      "icon": "📒",
+      "iconColor": "teal",
+      "sha256": "ed00e5c21bd8e2f50ee6c0a536c380e362163ce2cba85d0472262c9283b4b64f"
     },
     {
       "kind": "agent",
       "id": "meeting-facilitator",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "会议决策助手",
       "description": "先厘清本次要决定的问题，再带着参与者核对结论。",
       "purpose": "work",
@@ -225,12 +231,14 @@
         "会议",
         "决策"
       ],
-      "sha256": "a2db4424695733b328573bd9248fa326658f1dc6e59f6e7057c8ab46f287a17f"
+      "icon": "📝",
+      "iconColor": "blue",
+      "sha256": "b0638cb9f5d45d85d50b13ed83d064fd0e24c2b068aeac5d23acfad00fffd5b2"
     },
     {
       "kind": "agent",
       "id": "recall-coach",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "主动回忆教练",
       "description": "一次只问一题，依据回答决定追问还是安排下一次复习。",
       "purpose": "study",
@@ -238,12 +246,14 @@
         "复习",
         "自测"
       ],
-      "sha256": "9d23765de4d02af05d12c2b0b4dfae716ff34c782dacc35fa39594e6ec59f732"
+      "icon": "💡",
+      "iconColor": "orange",
+      "sha256": "9fabf0d93a486947c34bdc783d73bb6b0584a317b86911fd357b11b38b91ccd6"
     },
     {
       "kind": "agent",
       "id": "weekend-planner",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "周末出行搭档",
       "description": "根据返程、体力和预约约束，协商一份留有余量的行程。",
       "purpose": "life",
@@ -251,12 +261,14 @@
         "旅行",
         "清单"
       ],
-      "sha256": "2ffd96e7e48ae0c0a12c3897ea3ed9b4f6f42953f22accf2731976be49ffd37a"
+      "icon": "🧭",
+      "iconColor": "orange",
+      "sha256": "0ff9f9f229bb87ae3647612f182d8ae2464fbed6fa3f69417f73bf6fc9a9a725"
     },
     {
       "kind": "skill",
       "id": "decision-notes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "决议提取",
       "description": "从会议原话找出已拍板的决定、行动项和仍有争议的问题。",
       "purpose": "work",
@@ -264,12 +276,14 @@
         "会议",
         "决策"
       ],
-      "sha256": "b74a894a498cef4d52bac94b1f3416a949fb6f95cdef02c9a3318e8fd6bf3544"
+      "icon": "📋",
+      "iconColor": "orange",
+      "sha256": "9e15db93882b8c84245fa84df6cae91457e89f17bd0518a716f0f296e205c755"
     },
     {
       "kind": "skill",
       "id": "evidence-check",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "证据对照",
       "description": "将一段论证拆成可核对的主张、证据和推论边界。",
       "purpose": "study",
@@ -277,12 +291,14 @@
         "阅读",
         "论证"
       ],
-      "sha256": "8d6028ab44f96b4ffe5edbc88c3f1b8fb9a4fbd9ab9881e089545dbc4fd0f16f"
+      "icon": "🔖",
+      "iconColor": "purple",
+      "sha256": "3e1b1ac6f583d603949a81e0dfa0a55670cceb50f6ab1a2d8eb0b9c91adae677"
     },
     {
       "kind": "skill",
       "id": "expense-split",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "账单拆分",
       "description": "把一句消费描述拆成可逐行录入的支出明细。",
       "purpose": "life",
@@ -290,12 +306,14 @@
         "记账",
         "月度回顾"
       ],
-      "sha256": "f48b7a576628397029a743257c9a0cb6bfffc852115781026329558ad3464970"
+      "icon": "🧾",
+      "iconColor": "teal",
+      "sha256": "5863f90883e79b2b404847436f9af909fdd58125b3f2040f0ce288920d335cef"
     },
     {
       "kind": "skill",
       "id": "handover-gaps",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "交接缺口检查",
       "description": "检查一份交接稿能否让接手人独立完成下一步。",
       "purpose": "work",
@@ -303,12 +321,14 @@
         "交接",
         "项目管理"
       ],
-      "sha256": "6f3ea58abfabdfcbba5bc313585f428a033bcc98c06fceb0a3502cc0815aba7b"
+      "icon": "🔎",
+      "iconColor": "blue",
+      "sha256": "1c0c8933d505a7c25aff5b37dc596ecebbf6a56dd71435bfb3aba2a6c641e49b"
     },
     {
       "kind": "skill",
       "id": "itinerary-buffer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "行程余量检查",
       "description": "找出行程中过紧的换乘、用餐或返程安排。",
       "purpose": "life",
@@ -316,12 +336,14 @@
         "旅行",
         "清单"
       ],
-      "sha256": "6a5cc8eb8ad66881541721aa697ebfe253d589ca4cfaf0e82cfbbaad5125394c"
+      "icon": "🎒",
+      "iconColor": "orange",
+      "sha256": "c4f1ac73170aad865bc26987c735dde2aa87ca99b26ae079887cc848e9e0d73b"
     },
     {
       "kind": "skill",
       "id": "recall-prompts",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "自测题生成",
       "description": "把一段材料变成解释题、应用题和边界题。",
       "purpose": "study",
@@ -329,7 +351,9 @@
         "复习",
         "自测"
       ],
-      "sha256": "b2c5ff7281d35ff00e4d02475488090b6c666b90197eef2217e08563c247d1f1"
+      "icon": "🗂️",
+      "iconColor": "blue",
+      "sha256": "6162db969a3a4620b45b80b0e2a9c742a3bd1defd48c86866fdaf2a6d7c92819"
     }
   ]
 }

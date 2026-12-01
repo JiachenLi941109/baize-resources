@@ -1,0 +1,37 @@
+{
+  "kind": "kit",
+  "id": "decision-room",
+  "version": "1.0.1",
+  "name": "会议决策套件",
+  "description": "从一个待决问题走到可跟进的会议结论。",
+  "purpose": "work",
+  "tags": [
+    "会议",
+    "决策"
+  ],
+  "kit": {
+    "guide": "先在会议记录写下待决问题。讨论结束后交给会议决策助手梳理分歧，再用决议提取逐项核对负责人和日期。",
+    "members": [
+      {
+        "kind": "template",
+        "id": "decision-meeting",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "agent",
+        "id": "meeting-facilitator",
+        "version": "1.0.1"
+      },
+      {
+        "kind": "skill",
+        "id": "decision-notes",
+        "version": "1.0.1"
+      }
+    ],
+    "entry": {
+      "kind": "agent",
+      "id": "meeting-facilitator",
+      "version": "1.0.1"
+    }
+  }
+}

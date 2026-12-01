@@ -1,0 +1,37 @@
+{
+  "kind": "kit",
+  "id": "project-relay",
+  "version": "1.0.1",
+  "name": "项目交接套件",
+  "description": "整理接手指南、找出阻塞项，并保留双方确认记录。",
+  "purpose": "work",
+  "tags": [
+    "交接",
+    "项目管理"
+  ],
+  "kit": {
+    "guide": "打开接手指南填写当前交付。由交接搭档模拟接手，运行缺口检查，再把未解决的问题分派给具体负责人。",
+    "members": [
+      {
+        "kind": "template",
+        "id": "project-handover",
+        "version": "1.0.0"
+      },
+      {
+        "kind": "agent",
+        "id": "handover-partner",
+        "version": "1.0.1"
+      },
+      {
+        "kind": "skill",
+        "id": "handover-gaps",
+        "version": "1.0.1"
+      }
+    ],
+    "entry": {
+      "kind": "template",
+      "id": "project-handover",
+      "version": "1.0.0"
+    }
+  }
+}

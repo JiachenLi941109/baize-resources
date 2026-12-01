@@ -12,4 +12,6 @@
 
 编辑时新增版本目录，保留已发布版本的原文件。运行 `node scripts/catalog.mjs` 生成目录，再运行 `node scripts/catalog.mjs --check`。原型在同一 Git 提交下读取目录与版本文件，并核对 SHA-256。浏览器中的下载记录供原型演示使用。
 
+代理和技能的发布者可以在 `resource.json` 中指定图标。例如 `"icon": "🧾", "iconColor": "teal"` 会显示青绿色圆底的小票。自带图片请将文件放在同一版本的 `assets/` 目录，填写 `"icon": "asset:assets/icon.png"`。支持 PNG、JPEG 和 WebP。透明图案可搭配底色，自带背景的图片可省略 `iconColor`。
+
 原型通过公开的 `catalog-ref.txt` 获取已验证目录的 Git 提交号，可直接匿名读取静态文件。发布时先提交内容与生成的目录，运行 `git rev-parse HEAD > catalog-ref.txt`，再单独提交这个指针并推送。这样一次访问的目录和正文均来自同一个提交。

@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { readdir, readFile, writeFile } from 'node:fs/promises'
+import { access, readdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 
@@ -9,6 +9,21 @@ const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const versionPattern = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/
 const resources = []
 const publications = new Map()
+const iconColors = new Set(['gray', 'brown', 'orange', 'red', 'yellow', 'green', 'teal', 'blue', 'purple', 'pink'])
+
+async function validateIcon(resource, directory) {
+  const { icon, iconColor } = resource
+  if (iconColor !== undefined && !iconColors.has(iconColor)) throw Error('Unknown icon color: ' + key(resource))
+  if (icon === undefined) return
+  if (typeof icon !== 'string' || icon.length > 160) throw Error('Invalid icon: ' + key(resource))
+  if (/^asset:assets\/[a-zA-Z0-9][a-zA-Z0-9._-]*\.(?:png|jpe?g|webp)$/.test(icon)) {
+    await access(path.join(directory, icon.slice('asset:'.length)))
+    return
+  }
+  const emoji = /^(?:[0-9#*]\uFE0F?\u20E3)+$/u.test(icon) || /^(?:\p{Regional_Indicator}){2}$/u.test(icon)
+    || (/\p{Extended_Pictographic}/u.test(icon) && !/[a-zA-Z0-9_-]/.test(icon))
+  if (!(icon.length <= 64 && emoji) && !/^hugeicons:[a-z0-9][a-z0-9-]*$/.test(icon)) throw Error('Invalid icon: ' + key(resource))
+}
 
 function contentTypes(nodes) {
   return nodes.flatMap(node => {
@@ -34,7 +49,9 @@ for (const kind of kinds) {
         throw Error('Invalid package: ' + key({kind,id,version}))
       }
       const data = resource[kind]
-      const entry = {kind, id, version, name, description, purpose, tags, sha256: createHash('sha256').update(bytes).digest('hex')}
+      await validateIcon(resource, path.join(folder, id, version))
+      const entry = {kind, id, version, name, description, purpose, tags, icon: resource.icon, iconColor: resource.iconColor,
+        sha256: createHash('sha256').update(bytes).digest('hex')}
       if (kind === 'template') {
         if (!data?.nodes?.length) throw Error('Empty template: ' + id)
         entry.contains = [...new Set(contentTypes(data.nodes))].sort()
